@@ -1,0 +1,34 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>GTA6DB</h1>
+      <p>
+        Your database for everything Grand Theft Auto VI. Track the
+        characters, explore the state of Leonida, and keep up with the
+        latest confirmed news and leaks as we count down to launch.
+      </p>
+      <p>
+        Browse character profiles, dig into map and location details, and
+        follow developments straight from official sources — all in one
+        place, kept accurate and spoiler-aware.
+      </p>
+      <p>
+        Use the navigation above to explore. New pages are added as more
+        about the game is confirmed.
+      </p>
+		</main>
+		<Footer />
+	</body>
+</html>
